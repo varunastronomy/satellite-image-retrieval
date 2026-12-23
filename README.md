@@ -1,8 +1,14 @@
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="Satellite Image Retrieval · Rerank labeled Sentinel-2 tiles with natural-language queries.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
+
 # Satellite Image Retrieval
 
 Vision-language reranking of Sentinel-2 tiles from text queries.
 
-![Satellite imagery and pilot summary](assets/cover.webp)
+[Satellite imagery and pilot summary](assets/cover.webp)
 
 ## Results
 
